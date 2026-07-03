@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+	<OutputType>WinExe</OutputType>
+	<TargetFramework>net9.0-windows</TargetFramework>
+	<UseWPF>true</UseWPF>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\ClipMaster.Core\ClipMaster.Core.csproj" />
+	<ProjectReference Include="..\ClipMaster.Services\ClipMaster.Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.0" />
+	<PackageReference Include="MaterialDesignThemes" Version="4.3.0" />
+	<PackageReference Include="MaterialDesignColors" Version="2.7.0" />
+	<PackageReference Include="Newtonsoft.Json" Version="14.0.2" />
+  </ItemGroup>
+
+</Project>

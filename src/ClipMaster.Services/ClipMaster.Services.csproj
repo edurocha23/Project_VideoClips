@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	<TargetFramework>net9.0</TargetFramework>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<Nullable>enable</Nullable>
+	<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\ClipMaster.Core\ClipMaster.Core.csproj" />
+	<PackageReference Include="Microsoft.Data.Sqlite" Version="7.1.9" />
+	<PackageReference Include="Newtonsoft.Json" Version="14.0.2" />
+	<PackageReference Include="SkiaSharp" Version="2.88.0" />
+  </ItemGroup>
+
+</Project>
